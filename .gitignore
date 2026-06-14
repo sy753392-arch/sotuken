@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large or generated research data
+data/raw/*
+data/processed/*
+data/calibration/*
+experiments/results/*
+
+# Keep directory placeholders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/calibration/.gitkeep
+!experiments/results/.gitkeep
+
+# Video and image outputs
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.MP4
+*.MOV
+*.AVI
+*.MKV
+
+# Generated plots and temporary outputs
+outputs/
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
